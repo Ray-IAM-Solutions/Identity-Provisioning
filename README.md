@@ -28,11 +28,11 @@ Creating departmental security groups:  <br/>
 <img src="https://i.imgur.com/sRFrzid.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
- User provisioning password:  <br/>
+ User account password setup:  <br/>
 <img src="https://i.imgur.com/LPEdTNk.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
- Prompting user to change password at first logon:  <br/>
+ User prompted to change password at first logon:  <br/>
 <img src="https://i.imgur.com/ghqGKLN.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
