@@ -1,5 +1,5 @@
 # Identity-Provisioning
-I am demonstrating here a secured Identity Provisioning using Windows Server 2019 Active Directory Domain Services (AD DS). I am covering controlled user account creation, role-based access control (RBAC), security group assignment, least-privilege enforcement, and account configuration to protect business resources, prevent unauthorized access, and support organizational security.
+I am demonstrating secure identity provisioning using Windows Server 2019 Active Directory Domain Services (AD DS). This covers controlled user account creation, role-based access control (RBAC), security group assignment, least-privilege enforcement, and account configuration to protect business resources, prevent unauthorized access, and support organizational security.
 
 # Program Walk-Through:
 
@@ -20,10 +20,23 @@ Adding a user to the ICT OU:  <br/>
 <img src="https://i.imgur.com/xwELq2N.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Confirmation Test That Unauthorized Departments Cannot Access Other Departmental Folder:  <br/>
-<img src="https://i.imgur.com/Afe3QvF.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Creating departmental security groups:  <br/>
+<img src="https://i.imgur.com/vV3wqJp.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
+ Displaying a user's membership in the ICT security group:  <br/>
+<img src="https://i.imgur.com/sRFrzid.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+ User provisioning password:  <br/>
+<img src="https://i.imgur.com/LPEdTNk.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+ Prompting user to change password at first logon:  <br/>
+<img src="https://i.imgur.com/ghqGKLN.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+ 
 </p>
 
 <!--
