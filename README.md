@@ -12,12 +12,12 @@ Creating a user in ICT OU:  <br/>
 <img src="https://i.imgur.com/UNnglTe.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Configuring NTFS Permissions on Admin Folder: <br/>
-<img src="https://i.imgur.com/2AGx6nK.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Adding user properties: <br/>
+<img src="https://i.imgur.com/mBOzZh3.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Test Access Granted Using Windows 10 Domain Client:  <br/>
-<img src="https://i.imgur.com/UMW9SJi.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Adding a user to the ICT OU:  <br/>
+<img src="https://i.imgur.com/xwELq2N.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Confirmation Test That Unauthorized Departments Cannot Access Other Departmental Folder:  <br/>
